@@ -515,23 +515,33 @@ ul li {
     font-size: 24px;
 }
 
-.logo-infBox {
+.logo_infBox {
     display: flex;
-    justify-content: center;
+    justify-content: start;
     align-items: center;
     flex-direction: column;
-    
+    width: 600px;
+    height: 98px;
 }
 
 .footer_logo {
     display: flex;
     justify-content: center;
     align-items: center;
+    width: 425px;
+    height: 74px;
 }
 
+.footer_logo {
+    display: flex;
+    justify-content: start;
+}
 
 .logo_footer_p {
-    width: 520px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
 }
 
 
